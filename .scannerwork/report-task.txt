@@ -1,0 +1,6 @@
+projectKey=react-dashboard
+serverUrl=http://localhost:9000
+serverVersion=26.1.0.118079
+dashboardUrl=http://localhost:9000/dashboard?id=react-dashboard
+ceTaskId=0a353442-13ca-4a9d-a58c-8aa36f250122
+ceTaskUrl=http://localhost:9000/api/ce/task?id=0a353442-13ca-4a9d-a58c-8aa36f250122
